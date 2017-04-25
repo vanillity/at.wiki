@@ -1,3 +1,3 @@
 Welcome to the at wiki!
 
-* [[Not Implemented Yet]]
+* [[Not Implemented Yet | NotImplementedYet]]
